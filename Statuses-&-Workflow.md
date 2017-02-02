@@ -1,6 +1,6 @@
 ## Statuses
 
-Libraries and samples have internal statuses, which help to show them in particular tables. Also, they ensure a passed Quality Check or that all necessary fields have been filled in in the previous step in the workflow.
+Libraries and samples have internal statuses, which help to show the records in particular tables. Also, they ensure a passed Quality Check or that all necessary fields have been filled in in the previous step in the workflow.
 
 | Status code | Color                                            | Title                | Description |
 |-------------|--------------------------------------------------|----------------------|-------------|
