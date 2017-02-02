@@ -16,7 +16,7 @@ Libraries and samples have internal statuses, which help to show the records in 
 
 ### 1. Startpage
 
-* Assign `status=0` to the new libraries and samples.
+* Assign `status=0` to new libraries and samples.
 
 ### 2. Libraries/Samples
 
