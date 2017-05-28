@@ -4,9 +4,10 @@ Libraries and samples have internal statuses, which help to show the records in 
 
 | Status code | Color                                            | Title                |
 |-------------|--------------------------------------------------|----------------------|
+| -2          | ![](http://placehold.it/15/ffc107/000000?text=+) | Quality compromised  |
 | -1          | ![](http://placehold.it/15/ef5350/000000?text=+) | Quality failed       |
 | 0           | ![](http://placehold.it/15/9e9e9e/000000?text=+) | Pending submission   |
-| 1           | ![](http://placehold.it/15/ffc107/000000?text=+) | Submission completed |
+| 1           | ![](http://placehold.it/15/8d6e63/000000?text=+) | Submission completed |
 | 2           | ![](http://placehold.it/15/66bb6a/000000?text=+) | Quality approved     |
 | 3           | ![](http://placehold.it/15/3f51b5/000000?text=+) | Library prepared     |
 | 4           | ![](http://placehold.it/15/f48fb1/000000?text=+) | Library pooled       |
