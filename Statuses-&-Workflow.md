@@ -53,4 +53,8 @@ Libraries and samples have internal statuses, which help to show the records in 
 * Show only those `Pools` whose _all_ libraries have `status=4`.
 * Assign `status=5` if a `Pool` has been loaded on a `Flowcell`.
 
-_To be completed..._
+### 8. Load Flowcells
+
+* Show only those lanes which have `status=5`.
+* Assign `status=6` if a `Lane` is completed and hide it from the table.
+* Hide those `Requests` whose libraries/samples (at least, one) have reached `status=6`.
