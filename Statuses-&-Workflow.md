@@ -57,4 +57,4 @@ Libraries and samples have internal statuses, which help to show the records in 
 
 * Show only those lanes which have `status=5`.
 * Assign `status=6` if a `Lane` is completed and hide it from the table.
-* Hide those `Requests` whose libraries/samples (at least, one) have reached `status=6`.
+* Hide `Requests` whose libraries/samples (at least, one) have reached `status=6` (for staff only).
